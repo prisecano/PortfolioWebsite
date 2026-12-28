@@ -331,6 +331,74 @@ ul.nav a:hover {
 	border-bottom-right-radius: 25px;
 }
 
+/* =========================== Section content =========================== */
+section .wrapper > p {
+	margin-top: 16px;
+}
+
+section .wrapper > h3 {
+	margin-top: 32px;
+}
+
+section li {
+	color: white;
+}
+
+section .meta {
+	color: rgb(185, 185, 185);
+}
+
+.textlink {
+	text-decoration: underline;
+}
+
+.timeline {
+	margin-top: 24px;
+	border-left: 3px solid;
+	border-image: linear-gradient(180deg, rgba(0, 190, 20, 1) 0%, rgba(0, 198, 255, 1) 100%) 1;
+}
+
+.timeline > li {
+	padding: 0 0 24px 24px;
+}
+
+.timeline > li:last-child {
+	padding-bottom: 0;
+}
+
+.timeline .meta + p:not(.meta),
+.card .meta + p:not(.meta) {
+	margin-top: 8px;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+	gap: 24px;
+	margin-top: 24px;
+}
+
+.card {
+	padding: 24px;
+	background-color: rgb(36, 36, 36);
+	border-top: 3px solid #00c172;
+	border-radius: 10px;
+}
+
+.tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.tags li {
+	padding: 4px 12px;
+	border: 1px solid #00c3a1;
+	border-radius: 16px;
+	font-size: 0.875em;
+}
+
 /* =========================== Footer =========================== */
 footer {
 	margin-top: -100px;
@@ -584,6 +652,10 @@ Helper classes
 }
 
 @media only screen and (max-width: 1010px) {
+	.wrapper {
+		width: 85%;
+	}
+
 	nav {
 		margin-left: 0;
 	}
